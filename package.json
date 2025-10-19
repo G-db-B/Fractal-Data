@@ -1,0 +1,18 @@
+{
+  "name": "fractal-data",
+  "private": true,
+  "scripts": {
+    "build": "pnpm --filter \"./apps/*\" build",
+    "dev": "pnpm --parallel --filter \"./apps/*\" dev",
+    "start": "pnpm --filter \"./apps/*\" start",
+    "lint": "pnpm --filter \"./packages/*\" lint && pnpm --filter \"./apps/*\" lint",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\""
+  },
+  "devDependencies": {
+    "prettier": "^3.2.5",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
